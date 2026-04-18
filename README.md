@@ -1,5 +1,5 @@
 buenas profe le entrego el trabajo de la clase 5 lo hicimos entre dos.
 
-Nombres: Núñez Marcos.
+Nombre: Constanza Luna.
 
-Nombres: Constanza Luna.
+Nombre: Nuñez Marcos
